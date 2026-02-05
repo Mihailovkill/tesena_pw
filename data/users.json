@@ -1,0 +1,10 @@
+{
+  "guestUser": {
+    "firstName": "Jan",
+    "lastName": "Tester",
+    "email": "jan.tester@example.com",
+    "address": "Dlouhá 123",
+    "city": "Praha",
+    "zip": "110 00"
+  }
+}
